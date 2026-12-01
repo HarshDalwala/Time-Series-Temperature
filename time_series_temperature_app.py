@@ -38,7 +38,7 @@ st.caption("Time Series Analysis and Forecasting")
 # as this Python file, OR update the full path below.
 # ---------------------------------------------------------
 base_folder = Path(
-    r"C:\Users\admin\Desktop\Tops Technology\Machine Learning\data set\0 Projects\0 Final Projects\Project 8 - Time series analysis streamlit app - temp\daily_minimum_temperatures.csv"
+    r"daily_minimum_temperatures.csv"
 )
 
 if not base_folder.exists():
